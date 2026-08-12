@@ -1,0 +1,15 @@
+BOTFATHER — КОРОТКО
+
+1. Откройте @BotFather.
+2. /mybots
+3. Выберите вашего бота.
+4. Bot Settings -> Configure Mini App -> Enable Mini App.
+5. URL: https://ВАШ-ДОМЕН/mini
+
+Для кнопки меню вручную:
+Bot Settings -> Menu Button
+Текст: Открыть заявки
+URL: https://ВАШ-ДОМЕН/mini
+
+Но после размещения проекта достаточно зайти в /admin и нажать
+«Проверить и подключить Mini App» — кнопка меню установится автоматически.

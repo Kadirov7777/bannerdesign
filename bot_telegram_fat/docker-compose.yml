@@ -1,0 +1,11 @@
+services:
+  fatir-miniapp:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "8790:8790"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - HOST=0.0.0.0
+      - PORT=8790
